@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>QKD Controller Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>QKD Network Dashboard</h1>
+</header>
+
+<main>
+    <table id="nodesTable">
+        <thead>
+            <tr>
+                <th>Node ID</th>
+                <th>X</th>
+                <th>Y</th>
+                <th>Available Keys</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <section style="margin-top: 40px;">
+        <h2>Robot Position Map</h2>
+        <canvas id="robotCanvas" width="600" height="400"></canvas>
+    </section>
+</main>
+
+<script src="js/dashboard.js"></script>
+</body>
+</html>

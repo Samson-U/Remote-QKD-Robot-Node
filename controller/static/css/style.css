@@ -1,0 +1,42 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: #fff;
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #333;
+    text-align: center;
+}
+
+th {
+    background: #222;
+}
+
+.status-active {
+    color: #00ff88;
+}
+
+.status-low {
+    color: #ff4444;
+}
+
+canvas {
+    background: #000;
+    border: 2px solid #333;
+    display: block;
+    margin: 20px auto;
+}
